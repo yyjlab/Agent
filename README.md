@@ -6,7 +6,9 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| [AGENTS.md](AGENTS.md) | 任务范围、授权边界、结果汇报及专项规则入口 |
+| [AGENTS.md](AGENTS.md) | 专项规则索引 |
+| [AGENTS.global.md](AGENTS.global.md) | Codex 全局入口模板 |
+| [core.md](core.md) | 规则保护及全局执行规则 |
 | [discipline.md](discipline.md) | 极简回答、直言纠偏、两击即停及脚本防灾纪律 |
 | [documentation.md](documentation.md) | 文档编写规范，涵盖标题、内容、命令、排版和维护 |
 | [ui-design.md](ui-design.md) | 界面精简规范，以操作和结果为主，避免冗余说明和提示块 |
@@ -21,4 +23,4 @@
 - 目标项目已有 `AGENTS.md` 时，保留原有规则，只补充专项规范的适用场景和读取要求。
 - 也可以在目标项目入口中引用本仓库的本地文件，但必须写明实际路径，并确保 AI 能读取；只粘贴仓库链接不能保证自动加载规范。
 - 规则只在对应专项文档中维护。新增规范时，同步更新入口和上方列表。
-- 本机全局入口先读取这里的 AGENTS.md。请按主题维护上表中的规范，全局原件备份仅供追溯。
+- 本机全局入口 `C:/Users/wfq101755/.codex/AGENTS.md` 与 `AGENTS.global.md` 保持一致。Git 只跟踪仓库内的模板。修改入口时同步两份，恢复前先比较差异。历史备份仅供追溯。
