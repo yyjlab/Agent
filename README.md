@@ -7,6 +7,7 @@
 | 文件 | 用途 |
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | 任务范围、授权边界、结果汇报及专项规则入口 |
+| [discipline.md](discipline.md) | 极简回答、直言纠偏、两击即停及脚本防灾纪律 |
 | [documentation.md](documentation.md) | 文档编写规范，涵盖标题、内容、命令、排版和维护 |
 | [ui-design.md](ui-design.md) | 界面精简规范，以操作和结果为主，避免冗余说明和提示块 |
 | [tool-usage.md](tool-usage.md) | PowerShell 7、FastCtx 的使用分工及上下文节省规则 |
